@@ -1,18 +1,37 @@
- # 🐚 MiniShell – Unix-Like Shell Implementation in C
+<h1 align="center">🐚 MiniShell</h1>
+<h3 align="center">Unix-Like Shell Implementation in C</h3>
 
-A custom Unix-like shell implemented in C that replicates core behavior of Bash, including command execution, pipelines, redirections, environment variable expansion, and signal handling.
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" />
+  <img src="https://img.shields.io/badge/Platform-Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/System-POSIX-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Build-GCC-red?style=for-the-badge&logo=gnu" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" />
+</p>
+
+---
+
+## 🚀 Overview
+
+**MiniShell** is a custom Unix-like command-line shell built in C that replicates core behavior of Bash, including command execution, pipelines, redirections, environment variable expansion, and signal handling.
+
+This project demonstrates strong understanding of:
+- Operating Systems
+- Process Management
+- Inter-Process Communication
+- Low-level Linux System Calls
 
 🔗 Repository: https://github.com/rajratan-rajput/minishell
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- Command execution using `fork()` and `execve()`
-- Multiple pipes support (`|`)
-- Input and output redirection (`<`, `>`, `>>`)
-- Here-document (`<<`)
-- Built-in commands:
+- 🔹 Command execution using `fork()` and `execve()`
+- 🔹 Multiple pipes support (`|`)
+- 🔹 Input and output redirection (`<`, `>`, `>>`)
+- 🔹 Here-document (`<<`)
+- 🔹 Built-in commands:
   - `echo`
   - `cd`
   - `pwd`
@@ -20,26 +39,27 @@ A custom Unix-like shell implemented in C that replicates core behavior of Bash,
   - `unset`
   - `env`
   - `exit`
-- Environment variable expansion (`$HOME`, `$PATH`, `$?`)
-- Proper signal handling (`Ctrl+C`, `Ctrl+D`, `Ctrl+\`)
-- Process management and pipeline execution
-- Modular architecture (lexer → parser → executor)
+- 🔹 Environment variable expansion (`$HOME`, `$PATH`, `$?`)
+- 🔹 POSIX signal handling (`Ctrl+C`, `Ctrl+D`, `Ctrl+\`)
+- 🔹 Modular architecture (Lexer → Parser → Executor)
 
 ---
 
-## 🏗️ Architecture Overview
+## 🏗️ Architecture Flow
 
-User Input  
-   ↓  
-Tokenization (Lexer)  
-   ↓  
-Parsing (Build Command Structure)  
-   ↓  
-Execution Engine  
-   ↓  
-Redirections & Pipes Handling  
-   ↓  
-Signal Management  
+```
+User Input
+   ↓
+Tokenization (Lexer)
+   ↓
+Parsing (Command Structure Creation)
+   ↓
+Execution Engine
+   ↓
+Redirections & Pipes Handling
+   ↓
+Signal Management
+```
 
 ---
 
@@ -63,7 +83,7 @@ src/
 
 ## ⚙️ Installation & Setup
 
-### Requirements
+### 📌 Requirements
 
 - Linux / WSL (Ubuntu recommended)
 - GCC
@@ -102,9 +122,9 @@ echo $HOME
 
 - Process creation using `fork()`
 - Program execution using `execve()`
-- File descriptor manipulation using `dup2()`
+- File descriptor duplication using `dup2()`
 - Inter-process communication using `pipe()`
-- Signal handling with `SIGINT`, `SIGQUIT`
+- POSIX signal handling (`SIGINT`, `SIGQUIT`)
 - Environment variable management
 - Command parsing & lexical analysis
 - Memory management in C
@@ -120,7 +140,7 @@ echo $HOME
 
 ## 👨‍💻 Author
 
-Raj Rajput  
+**Raj Rajput**  
 M.Tech Computer Science & Engineering  
 Systems Programming & Operating Systems Enthusiast  
 
